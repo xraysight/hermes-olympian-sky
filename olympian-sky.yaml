@@ -1,0 +1,147 @@
+name: olympian-sky
+label: Olympian Sky
+description: Sunlit blue-and-orange Hermes dashboard theme inspired by Olympus skies, tuned for stronger contrast.
+
+palette:
+  background:
+    hex: "#cdeeff"
+    alpha: 1
+  midground: "#0b2742"
+  foreground:
+    hex: "#b34000"
+    alpha: 0
+  warmGlow: "rgba(245, 176, 32, 0.40)"
+  noiseOpacity: 0.18
+
+typography:
+  fontSans: 'Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif'
+  fontMono: '"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace'
+  fontDisplay: '"Cinzel", Georgia, serif'
+  fontUrl: "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+  baseSize: "15px"
+  lineHeight: "1.58"
+  letterSpacing: "0.003em"
+
+layout:
+  radius: "1rem"
+  density: comfortable
+
+layoutVariant: standard
+
+colorOverrides:
+  card: "rgba(255, 252, 242, 0.97)"
+  cardForeground: "#071f36"
+  popover: "rgba(255, 252, 242, 0.99)"
+  popoverForeground: "#071f36"
+  primary: "#b34000"
+  primaryForeground: "#ffffff"
+  secondary: "#2f8fc4"
+  secondaryForeground: "#ffffff"
+  muted: "rgba(47, 143, 196, 0.16)"
+  mutedForeground: "#314f68"
+  accent: "#006fa8"
+  accentForeground: "#ffffff"
+  destructive: "#a93c2d"
+  destructiveForeground: "#ffffff"
+  success: "#006b36"
+  warning: "#8f3200"
+  border: "rgba(7, 31, 54, 0.34)"
+  input: "rgba(7, 31, 54, 0.40)"
+  ring: "#b34000"
+
+componentStyles:
+  card:
+    background: "linear-gradient(180deg, rgba(255, 253, 245, 0.98), rgba(232, 247, 255, 0.95))"
+    boxShadow: "0 18px 48px rgba(38, 91, 129, 0.24), inset 0 0 0 1px rgba(7, 31, 54, 0.16)"
+  header:
+    background: "linear-gradient(90deg, rgba(255, 248, 224, 0.98), rgba(190, 230, 252, 0.94))"
+    boxShadow: "0 10px 28px rgba(38, 91, 129, 0.16), inset 0 -1px 0 rgba(7, 31, 54, 0.18)"
+  sidebar:
+    background: "linear-gradient(180deg, rgba(222, 244, 255, 0.98), rgba(255, 245, 210, 0.94))"
+    boxShadow: "inset -1px 0 0 rgba(7, 31, 54, 0.20)"
+  backdrop:
+    background: "radial-gradient(circle at 18% 8%, rgba(245, 176, 32, 0.32), transparent 22%), radial-gradient(circle at 82% 2%, rgba(47, 143, 196, 0.34), transparent 34%), linear-gradient(180deg, #cdeeff 0%, #edf9ff 45%, #ffe9a8 100%)"
+  tab:
+    boxShadow: "inset 0 -1px 0 rgba(179, 64, 0, 0.42)"
+
+customCSS: |
+  :root body {
+    color: #071f36;
+  }
+
+  :root body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      radial-gradient(circle at 14% 10%, rgba(245, 176, 32, 0.20), transparent 12rem),
+      radial-gradient(ellipse at 50% -10%, rgba(255, 255, 255, 0.42), transparent 32rem);
+  }
+
+  :root body::after {
+    content: "☤";
+    position: fixed;
+    right: 1.25rem;
+    bottom: 0.85rem;
+    pointer-events: none;
+    z-index: 90;
+    color: rgba(179, 64, 0, 0.18);
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 1;
+  }
+
+  :root button,
+  :root [role="button"] {
+    font-weight: 600;
+  }
+
+  :root .hcc-root .hcc-hero button.hcc-value,
+  :root .hcc-root .hcc-hero [role="button"].hcc-value {
+    color: var(--color-primary-foreground) !important;
+  }
+
+  :root .text-muted-foreground {
+    color: #314f68 !important;
+  }
+
+  :root #app-sidebar > div:first-child .text-midground {
+    color: #003f66 !important;
+    mix-blend-mode: normal !important;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55), 0 0 12px rgba(0, 111, 168, 0.22);
+  }
+
+  :root .text-yellow-300,
+  :root .text-yellow-400,
+  :root .text-yellow-500,
+  :root .text-amber-300,
+  :root .text-amber-400,
+  :root .text-amber-500,
+  :root .text-warning,
+  :root [class*="text-warning"],
+  :root .memory-ui-trust-mid {
+    color: #8f3200 !important;
+  }
+
+  :root [class*="border-warning"],
+  :root .memory-ui-trust-mid {
+    border-color: rgba(143, 50, 0, 0.68) !important;
+  }
+
+  :root [class*="bg-warning"] {
+    background-color: rgba(143, 50, 0, 0.16) !important;
+  }
+
+  :root .text-green-300,
+  :root .text-green-400,
+  :root .text-green-500,
+  :root .text-emerald-300,
+  :root .text-emerald-400,
+  :root .text-emerald-500,
+  :root .text-lime-300,
+  :root .text-lime-400,
+  :root .text-lime-500 {
+    color: #006b36 !important;
+  }
