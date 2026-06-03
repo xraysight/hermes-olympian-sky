@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="xraysight/hermes-agent-dashboard-theme-olympian-sky"
+REPO="xraysight/hermes-olympian-sky"
 THEME="olympian-sky.yaml"
 
 if [[ -n "${HERMES_HOME:-}" ]]; then

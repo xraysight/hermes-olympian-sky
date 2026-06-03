@@ -10,7 +10,7 @@ Copy `olympian-sky.yaml` into your Hermes dashboard themes folder:
 
 ```bash
 mkdir -p ~/.hermes/dashboard-themes
-curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-agent-dashboard-theme-olympian-sky/main/olympian-sky.yaml   -o ~/.hermes/dashboard-themes/olympian-sky.yaml
+curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-olympian-sky/main/olympian-sky.yaml   -o ~/.hermes/dashboard-themes/olympian-sky.yaml
 ```
 
 Then reload the dashboard in your browser and select **Olympian Sky** from the theme picker.
@@ -21,19 +21,19 @@ If you run Hermes with a named profile, install into that profile instead:
 
 ```bash
 mkdir -p ~/.hermes/profiles/<profile>/dashboard-themes
-curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-agent-dashboard-theme-olympian-sky/main/olympian-sky.yaml   -o ~/.hermes/profiles/<profile>/dashboard-themes/olympian-sky.yaml
+curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-olympian-sky/main/olympian-sky.yaml   -o ~/.hermes/profiles/<profile>/dashboard-themes/olympian-sky.yaml
 ```
 
 ## One-line install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-agent-dashboard-theme-olympian-sky/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-olympian-sky/main/install.sh | bash
 ```
 
 For a named profile:
 
 ```bash
-HERMES_PROFILE=<profile> curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-agent-dashboard-theme-olympian-sky/main/install.sh | bash
+HERMES_PROFILE=<profile> curl -fsSL https://raw.githubusercontent.com/xraysight/hermes-olympian-sky/main/install.sh | bash
 ```
 
 ## What is included
